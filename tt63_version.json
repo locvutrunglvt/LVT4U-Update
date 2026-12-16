@@ -1,0 +1,11 @@
+{
+  "version": "2.11.157",
+  "release_date": "2026-12-17",
+  "size_bytes": 63607197,
+  "sha256": "1ae5faaa96d0b6144a57a43f860ef7c5e3467301e90d00672199b4954d9e22e6",
+  "download_url": "https://lvtfield.lvtcenter.it.com/downloads/LVT_TT63_MapInfo.exe",
+  "fallback_url": "https://github.com/locvutrunglvt/LVT4U-Update/releases/download/tt63-v2.11.157/LVT_TT63_MapInfo.exe",
+  "changelog_vi": "Bổ sung Auto-Update 1-chạm (kiểm tra SHA-256, tự cập nhật & khởi động lại), đọc MapInfo .TAB TCVN3 -> UTF-8 chuẩn Thông tư 63/2026.",
+  "changelog_en": "Added 1-click OTA Auto-Update (SHA-256 verified self-replace), MapInfo .TAB TCVN3 -> UTF-8 Circular 63/2026 reports.",
+  "changelog": "Auto-Update 1-chạm + MapInfo TCVN3 -> UTF-8 Thông tư 63/2026"
+}
