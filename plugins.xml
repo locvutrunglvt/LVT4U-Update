@@ -1,19 +1,19 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <plugins>
-    <pyqgis_plugin name="LVT4U" version="2.11.158" plugin_id="lvt4u">
+    <pyqgis_plugin name="LVT4U" version="2.11.159" plugin_id="lvt4u">
         <description><![CDATA[All-in-one GIS toolkit: thematic maps, lot labels, MBTiles, KML/KMZ, basemaps, font conversion, CRS tools, map layouts, Excel-to-GIS, Circular 63/2026 reports, and Fix Center.]]></description>
         <about><![CDATA[LVT4U is a comprehensive QGIS plugin suite by Loc Vu Trung designed for forestry, land management, and GIS mapping workflows.]]></about>
-        <version>2.11.158</version>
+        <version>2.11.159</version>
         <qgis_minimum_version>3.16</qgis_minimum_version>
         <qgis_maximum_version>4.99</qgis_maximum_version>
         <homepage>https://github.com/locvutrunglvt/LVT4U-Update</homepage>
         <file_name>LVT4U.zip</file_name>
         <author_name><![CDATA[Loc Vu Trung]]></author_name>
-        <download_url>https://github.com/locvutrunglvt/LVT4U-Update/releases/download/v2.11.158/LVT4U.zip</download_url>
-        <sha256>03e70455c0ce8008476cddb98ea90b6d606d313f4e6d75b3c1516563d244b75d</sha256>
+        <download_url>https://github.com/locvutrunglvt/LVT4U-Update/releases/download/v2.11.159/LVT4U.zip</download_url>
+        <sha256>ce5890be9a529035743c018a4a090e4f35bce419d8395e725081663ae3e0ebbf</sha256>
         <uploaded_by><![CDATA[Loc Vu Trung]]></uploaded_by>
         <create_date>2025-01-01</create_date>
-        <update_date>2026-12-17</update_date>
+        <update_date>2026-12-18</update_date>
         <experimental>False</experimental>
         <deprecated>False</deprecated>
         <tracker>https://github.com/locvutrunglvt/LVT4U-Update/issues</tracker>
