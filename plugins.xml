@@ -1,23 +1,20 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <plugins>
-    <pyqgis_plugin name="LVT4U" version="2.11.162" plugin_id="lvt4u">
-        <description><![CDATA[All-in-one GIS toolkit: thematic maps, lot labels, MBTiles, KML/KMZ, basemaps, font conversion, CRS tools, map layouts, Excel-to-GIS, Circular 63/2026 reports, and Fix Center.]]></description>
-        <about><![CDATA[LVT4U is a comprehensive QGIS plugin suite by Loc Vu Trung designed for forestry, land management, and GIS mapping workflows.]]></about>
-        <version>2.11.162</version>
-        <qgis_minimum_version>3.16</qgis_minimum_version>
-        <qgis_maximum_version>4.99</qgis_maximum_version>
-        <homepage>https://github.com/locvutrunglvt/LVT4U-Update</homepage>
-        <file_name>LVT4U.zip</file_name>
-        <author_name><![CDATA[Loc Vu Trung]]></author_name>
-        <download_url>https://github.com/locvutrunglvt/LVT4U-Update/releases/download/v2.11.162/LVT4U.zip</download_url>
-        <sha256>9ae115f421a5102d92fba7fc4bac25e21e489879683f62ef5e038214c996da2e</sha256>
-        <uploaded_by><![CDATA[Loc Vu Trung]]></uploaded_by>
-        <create_date>2025-01-01</create_date>
-        <update_date>2026-12-22</update_date>
-        <experimental>False</experimental>
-        <deprecated>False</deprecated>
-        <tracker>https://github.com/locvutrunglvt/LVT4U-Update/issues</tracker>
-        <repository>https://github.com/locvutrunglvt/LVT4U-Update</repository>
-        <tags>vietnam,laos,forestry,thematic,layout,atlas,kml,mbtiles,crs,vn2000,basemap,font,cadastral,land,excel</tags>
-    </pyqgis_plugin>
+  <pyqgis_plugin name="LVT4U" version="2.11.163">
+    <description>All-in-one GIS toolkit: thematic maps, lot labels, MBTiles, KML/KMZ, basemaps, font conversion, CRS tools, map layouts, Excel-to-GIS, EUDR export, and AI Tree Detection.</description>
+    <about>LVT4U is a comprehensive QGIS plugin suite designed for forestry, land management, and international compliance workflows.</about>
+    <version>2.11.163</version>
+    <qgis_minimum_version>3.16</qgis_minimum_version>
+    <qgis_maximum_version>4.99</qgis_maximum_version>
+    <homepage>https://github.com/locvutrunglvt/LVT4U-Update</homepage>
+    <file_name>LVT4U.zip</file_name>
+    <icon>icon.png</icon>
+    <author_name>Loc Vu Trung</author_name>
+    <download_url>https://github.com/locvutrunglvt/LVT4U-Update/releases/latest/download/LVT4U.zip</download_url>
+    <tracker>https://github.com/locvutrunglvt/LVT4U-Update/issues</tracker>
+    <repository>https://github.com/locvutrunglvt/LVT4U-Update</repository>
+    <tags>vietnam,laos,forestry,thematic,layout,atlas,kml,eudr,geojson,mbtiles,crs,vn2000,basemap,font,cadastral,land,excel,ai,tree_detection</tags>
+    <category>Vector</category>
+    <experimental>False</experimental>
+  </pyqgis_plugin>
 </plugins>
